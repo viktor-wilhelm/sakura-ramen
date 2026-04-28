@@ -1,0 +1,656 @@
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0px;
+  overflow-x: hidden;
+}
+
+.hero {
+  background-image: url(img/hero.jpg);
+  height: 100vh;
+  background-size: cover;
+  background-position: bottom;
+  background-color: black;
+  padding-top: 170px;
+  text-align: center;
+}
+
+.header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  padding-top: 24px;
+  justify-content: space-between;
+  padding-left: 140px;
+  padding-right: 140px;
+}
+
+.flower {
+  height: 64px;
+}
+
+.navbar {
+  font-family: "Raleway", sans-serif;
+  display: flex;
+  align-items: center;
+  gap: 56px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-size: 24px;
+}
+.hide-mobile:hover {
+  text-decoration: underline;
+  filter: drop-shadow(0px 0px 4px #ffffff);
+}
+
+.phone {
+  display: flex;
+  background-color: #9f0908;
+  border-radius: 8px;
+  border: 2px solid white;
+}
+
+.phone:hover {
+  background-color: #c42a2a;
+}
+
+.number {
+  font-family: "Raleway", sans-serif;
+  color: white;
+  text-decoration: none;
+  padding-right: 15px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  font-feature-settings: "lnum";
+}
+
+.icon {
+  padding-left: 12px;
+  padding-right: 10px;
+}
+
+.cont-for-flagge {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.flagge {
+  height: 16px;
+  width: 32px;
+  object-fit: contain;
+}
+
+.flagge:hover {
+  cursor: pointer;
+  filter: invert(1) drop-shadow(4px 4px 4px #dfe4df);
+}
+
+.raleway96 {
+  font-family: "raleway", sans-serif;
+  font-weight: bold;
+  font-size: 96px;
+  color: white;
+  padding-bottom: 16px;
+  padding-top: 120px;
+  margin: 0;
+}
+
+.raleway24 {
+  font-family: "raleway", sans-serif;
+  font-size: 24px;
+  color: white;
+  text-align: center;
+}
+
+.headline {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.howto {
+  background-size: cover;
+  background-position: bottom;
+  background-color: white;
+  text-align: center;
+}
+
+.raleway80 {
+  font-family: "raleway", sans-serif;
+  font-weight: bold;
+  font-size: 80px;
+  color: #9f0908;
+  padding-top: 120px;
+  padding-bottom: 64px;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+}
+
+.howto-menu {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+
+.economica56 {
+  font-family: "economica", sans-serif;
+  font-weight: bold;
+  font-size: 56px;
+  color: black;
+  padding-top: 16px;
+  padding-bottom: 64px;
+}
+
+.Bild {
+  padding: 0;
+  width: 128px;
+}
+
+.position-hto {
+  display: flex;
+  justify-content: space-between;
+  padding-left: 140px;
+  padding-right: 140px;
+}
+
+.our-menu {
+  width: 100%;
+  background-size: cover;
+  background-image: url(./img/hintergrund-3.jpg);
+  padding-bottom: 120px;
+}
+
+.header-our {
+  display: flex;
+  justify-content: center;
+}
+
+.bild_our {
+  height: 352px;
+  padding-right: 80px;
+  padding-left: 140px;
+}
+
+.pricelist {
+  font-family: "raleway", sans-serif;
+  font-weight: bold;
+  font-size: 32px;
+  color: #675e54;
+  display: flex;
+  justify-content: center;
+}
+
+.cont-big {
+  display: flex;
+}
+
+.cont-for-pricelist {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.little_header {
+  font-family: "economica", sans-serif;
+  font-weight: bold;
+  font-size: 56px;
+  color: black;
+  padding-bottom: 16px;
+  margin: 0;
+}
+
+.width400 {
+  width: 30vw;
+  display: flex;
+  justify-content: space-between;
+}
+
+.cont-big-2 {
+  display: flex;
+  padding-top: 56px;
+  justify-content: flex-end;
+}
+
+.bild_our-2 {
+  height: 352px;
+  padding-right: 140px;
+  padding-left: 80px;
+  padding-bottom: 56px;
+}
+
+.header-find {
+  font-family: "raleway", sans-serif;
+  font-weight: bold;
+  font-size: 80px;
+  color: #9f0908;
+  display: flex;
+  justify-content: center;
+  margin: 0;
+  padding-top: 120px;
+  padding-bottom: 8px;
+}
+
+.adress {
+  font-family: "raleway", sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  color: #000000;
+  display: flex;
+  justify-content: center;
+  margin: 0;
+  font-feature-settings: "lnum";
+  padding-bottom: 64px;
+}
+
+.kapuziner {
+  display: flex;
+  justify-content: center;
+}
+
+.ubi {
+  height: 30px;
+  padding-right: 5px;
+}
+
+.map {
+  border: 0;
+  width: 100%;
+  height: 450px;
+}
+
+.footer {
+  align-content: space-between;
+  height: 144px;
+  display: flex;
+  align-items: center;
+  background-color: #0a141e;
+  justify-content: space-between;
+  padding-left: 120px;
+  padding-right: 120px;
+}
+
+.footer-flower {
+  height: 44px;
+  padding-right: 15px;
+}
+
+.footer-icons {
+  height: 40px;
+  padding-right: 10px;
+}
+
+.insta {
+  padding-right: 0;
+}
+
+.style-left {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.footer-headline {
+  font-family: "raleway", sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  color: white;
+  margin: 0;
+}
+
+/* Break point 0*/
+@media (max-width: 1240px) {
+  .navbar {
+    gap: 32px;
+  }
+
+  .header {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .position-hto {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .bild_our {
+    padding-left: 24px;
+    padding-right: 60px;
+  }
+
+  .bild_our-2 {
+    padding-right: 24px;
+    padding-left: 60px;
+  }
+
+  .width400 {
+    width: 40vw;
+  }
+}
+
+/* Break point 1*/
+@media (max-width: 1000px) {
+  .navbar {
+    gap: 24px;
+  }
+}
+
+/* iPad Mini Break point 2*/
+@media (max-width: 890px) {
+  .hide-mobile {
+    display: none;
+  }
+
+  .raleway96 {
+    font-size: 72px;
+  }
+
+  .raleway24 {
+    font-size: 20px;
+  }
+
+  .navbar a {
+    font-size: 20px;
+  }
+
+  .raleway80 {
+    font-size: 64px;
+    padding-top: 96px;
+    padding-bottom: 48px;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+  }
+
+  .Bild {
+    width: 112px;
+  }
+
+  .position-hto {
+    justify-content: space-between;
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .economica56 {
+    font-size: 32px;
+    padding-top: 8px;
+    padding-bottom: 96px;
+  }
+
+  .bild_our {
+    width: 55%;
+    height: auto;
+    box-sizing: border-box;
+    padding-right: 24px;
+    padding-left: 24px;
+  }
+
+  .little_header {
+    font-size: 32px;
+    padding-bottom: 16px;
+  }
+
+  .pricelist {
+    font-size: 24px;
+  }
+
+  .cont-big-2 {
+    padding-top: 32px;
+  }
+
+  .bild_our-2 {
+    width: 55%;
+    height: auto;
+    box-sizing: border-box;
+    padding-right: 24px;
+    padding-left: 24px;
+    padding-bottom: 32px;
+  }
+
+  .our-menu {
+    padding-bottom: 96px;
+  }
+
+  .header-find {
+    font-size: 64px;
+    padding-top: 96px;
+  }
+
+  .adress {
+    font-size: 20px;
+    padding-bottom: 48px;
+  }
+
+  .ubi {
+    height: 23px;
+    padding-right: 5px;
+  }
+
+  .map {
+    height: 700px;
+  }
+
+  .footer {
+    padding-left: 0px;
+    padding-right: 0px;
+  }
+
+  .insta {
+    padding-right: 24px;
+  }
+
+  .footer-flower {
+    padding-left: 24px;
+  }
+
+  .width400 {
+    width: 40vw;
+  }
+}
+
+/* Break point 3*/
+@media (max-width: 700px) {
+  .bild_our {
+    width: 55%;
+    height: auto;
+    box-sizing: border-box;
+    padding-left: 24px;
+    padding-right: 4px;
+  }
+
+  .bild_our-2 {
+    width: 55%;
+    height: auto;
+    box-sizing: border-box;
+    padding-right: 24px;
+    padding-left: 4px;
+  }
+
+  .width400 {
+    width: 40vw;
+  }
+}
+
+/* Break point 4*/
+@media (max-width: 576px) {
+  .flower {
+    height: 48px;
+  }
+  .navbar a {
+    font-size: 16px;
+  }
+
+  .raleway96 {
+    font-size: 44px;
+  }
+
+  .raleway24 {
+    font-size: 16px;
+  }
+
+  .raleway80 {
+    font-size: 40px;
+    padding-top: 72px;
+    padding-bottom: 8px;
+  }
+
+  .position-hto {
+    flex-direction: column;
+    margin-top: 32px;
+  }
+
+  .economica56 {
+    padding-top: 8px;
+    padding-bottom: 32px;
+  }
+
+  .our-menu {
+    margin-top: 40px;
+    padding-bottom: 72px;
+  }
+
+  .cont-big {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .cont-big-2 {
+    flex-direction: column-reverse;
+    align-items: center;
+  }
+
+  .bild_our {
+    padding-top: 32px;
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .bild_our-2 {
+    padding: 0;
+  }
+
+  .little_header {
+    padding-top: 24px;
+  }
+
+  .pricelist {
+    justify-content: flex-start;
+  }
+
+  .cont-for-pricelist {
+    align-self: flex-start;
+    padding-left: 16px;
+    padding-right: 16px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  .width400 {
+    width: calc(280% * (100vw / 576px));
+  }
+
+  .header-find {
+    font-size: 40px;
+    padding-top: 72px;
+  }
+
+  .adress {
+    font-size: 16px;
+    padding-bottom: 40px;
+  }
+
+  .ubi {
+    height: 16px;
+  }
+
+  .footer {
+    height: 86px;
+  }
+
+  .footer-flower {
+    padding-left: 16px;
+    height: 40px;
+  }
+
+  .footer-headline {
+    display: none;
+  }
+
+  .footer-icons {
+    height: 32px;
+    padding-right: 5px;
+  }
+
+  .insta {
+    padding-right: 16px;
+  }
+}
+
+/* Small phones Break point 5*/
+@media (max-width: 440px) {
+  .width400 {
+    width: calc(276% * (100vw / 576px));
+  }
+
+  .navbar {
+    gap: 8px;
+  }
+
+  .raleway96 {
+    padding: 0;
+  }
+
+  .number {
+    padding-top: 5px;
+    padding-bottom: 5px;
+  }
+
+  .flower {
+    height: 40px;
+  }
+
+  .header {
+    padding-left: 16px;
+    padding-right: 16px;
+    padding-top: 16px;
+  }
+
+  .cont-for-flagge {
+    gap: 4px;
+  }
+}
+
+/* Galaxy Fold Break point 6*/
+@media (max-width: 355px) {
+    .width400 {
+    width: calc(265% * (100vw / 576px));
+  }
+  .raleway96 {
+    font-size: 32px;
+  }
+
+  .raleway24 {
+    font-size: 12px;
+  }
+
+  .bild_our {
+    width: 55%;
+    height: auto;
+  }
+
+  .bild_our-2 {
+    width: 55%;
+    height: auto;
+  }
+}
